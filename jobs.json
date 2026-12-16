@@ -1,0 +1,6713 @@
+{
+  "updated": "2026-12-16",
+  "from": "2026-11-17",
+  "jobs": [
+    {
+      "id": 1210459,
+      "title": "27校招-AI产品经理-数据中台",
+      "company": "学而思",
+      "brand": "学而思",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/95443#/job/52ffd6ef-c03f-4b2b-9486-2c1fc39704a2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学类",
+        "心理学",
+        "统计学类",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "27校招-AI产品经理-数据中台\n应届毕业生，本科及以上，专业不限（计算机、统计、信息管理、心理学、教育相关均可），对教育行业服务体验或 AI 应用方向有真实兴趣，",
+      "major_requirement": "专业不限（计算机、统计、信息管理、心理学、教育相关均可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析基本功",
+        "Excel",
+        "SQL（多表关联、聚合、窗口函数）",
+        "文档与表达",
+        "Word",
+        "PPT",
+        "Axure 或 Figma 中至少一种原型工具"
+      ],
+      "posted_at": "2026-12-15T06:50:45",
+      "first_seen_at": "2026-12-15T21:00:20.368161",
+      "last_seen_at": "2026-12-15T21:16:39.196604"
+    },
+    {
+      "id": 1209854,
+      "title": "27校招-AI产品经理-数据中台",
+      "company": "好未来教育",
+      "brand": "好未来教育",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/52ffd6ef-c03f-4b2b-9486-2c1fc39704a2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学类",
+        "心理学",
+        "统计学类",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "27校招-AI产品经理-数据中台\n应届毕业生，本科及以上，专业不限（计算机、统计、信息管理、心理学、教育相关均可），对教育行业服务体验或 AI 应用方向有真实兴趣，",
+      "major_requirement": "专业不限（计算机、统计、信息管理、心理学、教育相关均可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析基本功",
+        "Excel",
+        "SQL（多表关联、聚合、窗口函数）",
+        "文档与表达",
+        "Word",
+        "PPT",
+        "Axure 或 Figma 中至少一种原型工具"
+      ],
+      "posted_at": "2026-12-15T06:50:45",
+      "first_seen_at": "2026-12-15T20:27:19.125552",
+      "last_seen_at": "2026-12-15T20:28:45.586050"
+    },
+    {
+      "id": 1209370,
+      "title": "AI产品助理（医药数据方向）",
+      "company": "上海数图健康医药科技有限公司",
+      "brand": "上海数图健康医药科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4q8v8E3tRAvy1g0vvi236JPb.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231537276683814166",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学类",
+        "人工智能",
+        "计算机科学与技术",
+        "医学",
+        "药学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "药学、医学、生物学、数学、统计、金融、计算机科学、人工智能、信息技术等专业硕士及以上学历（特别优秀的可放宽至本科）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 10000,
+      "skills": [
+        "访谈",
+        "问卷",
+        "场景观察",
+        "竞品分析",
+        "产品需求文档",
+        "B端产品的商业运营模式",
+        "AI产品开发流程",
+        "大模型(LLM)",
+        "agent",
+        "知识图谱",
+        "NLP",
+        "项目合作推进能力"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T19:25:50.817746",
+      "last_seen_at": "2026-12-15T19:27:38.783766"
+    },
+    {
+      "id": 1209088,
+      "title": "AI产品助理（医药数据方向）",
+      "company": "上海数图健康医药科技有限公司",
+      "brand": "上海数图健康医药科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4q8v8E3tRAvy1g0vvi236JPb.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231537276683814166",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学类",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "医学",
+        "药学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "药学、医学、生物学、数学、统计、金融、计算机科学、人工智能、信息技术等专业硕士及以上学历（特别优秀的可放宽至本科）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 10000,
+      "skills": [
+        "访谈、问卷、场景观察等方法",
+        "产品设计",
+        "产品需求文档",
+        "竞品分析",
+        "PPT",
+        "操作演示",
+        "B端产品的商业运营模式",
+        "AI产品开发流程",
+        "大模型(LLM)、agent、知识图谱、NLP等在医药领域的应用",
+        "沟通能力",
+        "逻辑思维",
+        "项目合作推进能力"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T19:23:20.993314",
+      "last_seen_at": "2026-12-15T19:24:58.600572"
+    },
+    {
+      "id": 1210268,
+      "title": "27校招-AI产品经理-数据中台",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/positions/52ffd6ef-c03f-4b2b-9486-2c1fc39704a2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "教育学类",
+        "心理学",
+        "统计学类",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "27校招-AI产品经理-数据中台\n应届毕业生，本科及以上，专业不限（计算机、统计、信息管理、心理学、教育相关均可），对教育行业服务体验或 AI 应用方向有真实兴趣，",
+      "major_requirement": "专业不限（计算机、统计、信息管理、心理学、教育相关均可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析基本功",
+        "Excel",
+        "SQL（多表关联、聚合、窗口函数）",
+        "文档与表达",
+        "Word",
+        "PPT",
+        "Axure 或 Figma 中至少一种原型工具"
+      ],
+      "posted_at": "2026-12-14T06:40:24",
+      "first_seen_at": "2026-12-15T20:55:00.802680",
+      "last_seen_at": "2026-12-15T20:56:46.993196"
+    },
+    {
+      "id": 1208453,
+      "title": "产品专员(J12366)",
+      "company": "星纵数字",
+      "brand": "星纵数字",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://yeastar.zhiye.com/campus/detail?jobAdId=1a3fbf3f-34ad-469b-b831-e32c242b4493",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科以上学历，计算机类、通信类等工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语能力",
+        "市场洞察力",
+        "行业分析能力"
+      ],
+      "posted_at": "2026-12-14T02:39:25",
+      "first_seen_at": "2026-12-14T22:36:28.409438",
+      "last_seen_at": "2026-12-15T22:32:53.067128"
+    },
+    {
+      "id": 1206839,
+      "title": "数字化工程师（水电与抽蓄）(J10582)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231362338270217505",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "水利水电工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：水利水电工程、计算机科学与技术、软件工程等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "文字功底"
+      ],
+      "posted_at": "2026-12-14T02:18:03",
+      "first_seen_at": "2026-12-14T19:24:58.694228",
+      "last_seen_at": "2026-12-15T19:27:56.444089"
+    },
+    {
+      "id": 1206648,
+      "title": "数字化工程师（水电与抽蓄）(J10582)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231362338270217505",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "水利水电工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：水利水电工程、计算机科学与技术、软件工程等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "组织、协调与沟通表达能力",
+        "文字功底"
+      ],
+      "posted_at": "2026-12-14T02:18:03",
+      "first_seen_at": "2026-12-14T19:20:12.211741",
+      "last_seen_at": "2026-12-15T19:21:37.172859"
+    },
+    {
+      "id": 1206841,
+      "title": "软件产品工程师(J10581)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231362266446955803",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "计算机科学与技术",
+        "软件工程",
+        "水利水电工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：水利水电工程、新能源科学与工程、计算机科学与技术、软件工程等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "用户调研",
+        "需求分析",
+        "产品设计方法论",
+        "产品功能规划",
+        "原型设计",
+        "高质量需求文档（PRD）撰写",
+        "产品生命周期管理",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-14T02:17:32",
+      "first_seen_at": "2026-12-14T19:24:58.694228",
+      "last_seen_at": "2026-12-15T19:27:56.444089"
+    },
+    {
+      "id": 1206649,
+      "title": "软件产品工程师(J10581)",
+      "company": "中国电建集团北京勘测设计研究院有限公司",
+      "brand": "中国电建",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/b68e7ebe044b2e6dd819fb37dbe2e876a62946de50779fba2600ec6018ee95ed.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231362266446955803",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "计算机科学与技术",
+        "软件工程",
+        "水利水电工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：水利水电工程、新能源科学与工程、计算机科学与技术、软件工程等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "用户调研",
+        "需求分析",
+        "产品设计方法论",
+        "产品功能规划",
+        "原型设计",
+        "需求文档（PRD）撰写",
+        "产品生命周期管理",
+        "跨部门协作",
+        "数据分析能力",
+        "核心指标评估产品效果"
+      ],
+      "posted_at": "2026-12-14T02:17:32",
+      "first_seen_at": "2026-12-14T19:20:12.211741",
+      "last_seen_at": "2026-12-15T19:21:37.172859"
+    },
+    {
+      "id": 1205470,
+      "title": "AI产品经理",
+      "company": "货拉拉",
+      "brand": "货拉拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/huolalahr/98660#/job/2a3c0f1a-48de-4b28-9c18-716476b6e61f",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科 / 研究生在读，2027年毕业，理工科背景；",
+      "major_requirement": "理工科背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI 应用",
+        "大模型",
+        "Agent",
+        "自制Agent / AI小工具经验",
+        "SQL/Excel数据分析能力"
+      ],
+      "posted_at": "2026-12-11T08:28:14",
+      "first_seen_at": "2026-12-11T21:11:57.473114",
+      "last_seen_at": "2026-12-15T20:31:17.001842"
+    },
+    {
+      "id": 1202297,
+      "title": "【医学专项】蚂蚁健康-医学策略（临床专科/中医/泛健康方向）-杭州/北京",
+      "company": "蚂蚁集团",
+      "brand": "蚂蚁集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kkEYj10jcyW1yWGQz15v8DU.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://talent.antgroup.com/off-campus-position?positionId=261210013300757",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "医学",
+        "临床医学"
+      ],
+      "graduation_requirement": "本岗位欢迎有工作经验、应届毕业生 来投递，以及在校生可直投实习生岗（实习期望：可尽快实习入职，实习期≥2个月）",
+      "major_requirement": "相关医学背景，硕士及以上，有临床执业经验（住院医及以上，要求规范化培训）。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "有临床执业经验（住院医及以上，要求规范化培训）",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "医学判断力",
+        "诊断、用药、就医等高风险内容做专业决策",
+        "医疗合规与风险边界",
+        "产品研发链路",
+        "大模型产品",
+        "AI 工具"
+      ],
+      "posted_at": "2026-12-10T07:23:36",
+      "first_seen_at": "2026-12-10T20:15:58.598801",
+      "last_seen_at": "2026-12-15T19:33:14.535583"
+    },
+    {
+      "id": 1203594,
+      "title": "事业企划(J13728)",
+      "company": "北京现代汽车有限公司",
+      "brand": "北京现代汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=51f2d1d0-5da3-4839-a0c9-ac488448c68c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "车辆工程、机械类等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET4级"
+      ],
+      "posted_at": "2026-12-10T06:16:35",
+      "first_seen_at": "2026-12-11T13:09:59.604786",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1203596,
+      "title": "智能网联(J13733)",
+      "company": "北京现代汽车有限公司",
+      "brand": "北京现代汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=65190248-cb1d-4d1a-9d46-15d9be6364b1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "通信工程",
+        "自动化",
+        "计算机类",
+        "交通运输类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、IT、交通、通信、汽车、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [
+        "英语CET4级"
+      ],
+      "posted_at": "2026-12-10T06:16:04",
+      "first_seen_at": "2026-12-11T13:09:59.604786",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1203166,
+      "title": "管培生（产品方向）-面向2027届-北京",
+      "company": "金山办公",
+      "brand": "金山办公",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cRrLf3YJs0H1rkcIS1qa6r1.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/wps/41436#/job/bc392c6e-b6c0-48d4-92bf-10b35b78e1ff",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "管培生（产品方向）-面向2027届-北京\n2027届毕业生，计算机相关专业、理工科背景优先；",
+      "major_requirement": "计算机相关专业、理工科背景优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流 AI 工具",
+        "产品全链路方案设计"
+      ],
+      "posted_at": "2026-12-10T01:59:09",
+      "first_seen_at": "2026-12-11T05:13:11.971553",
+      "last_seen_at": "2026-12-15T20:49:19.326449"
+    },
+    {
+      "id": 1203796,
+      "title": "解决方案工程师（海外）(J16812)",
+      "company": "国轩高科",
+      "brand": "国轩高科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gotion.zhiye.com/campus/detail?jobAdId=d2bb5e42-a204-4f5b-8e89-82a29f439238",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "硬件产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化",
+        "电子信息类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士以上学历，电气工程、电子信息、高压电网、机械及自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语流利"
+      ],
+      "posted_at": "2026-12-10T01:42:32",
+      "first_seen_at": "2026-12-11T17:42:57.532391",
+      "last_seen_at": "2026-12-15T21:02:21.787522"
+    },
+    {
+      "id": 1201210,
+      "title": "硬件产品经理（照明）",
+      "company": "智岩科技",
+      "brand": "智岩科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jwokU10kQQ72qFVlw4v5AOx.ico",
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://govee.zhiye.com/campus/detail?jobAdId=79e2f0fa-a4ff-4939-8c27-052d958fc6a0",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "硬件产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "机电技术教育",
+        "电子信息类",
+        "自动化",
+        "计算机类",
+        "物联网工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，电子信息、自动化、物联网、光学、计算机、机电等理工科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "智能硬件产品的软硬协作流程",
+        "数据敏感度"
+      ],
+      "posted_at": "2026-12-09T06:16:56",
+      "first_seen_at": "2026-12-09T21:38:13.296639",
+      "last_seen_at": "2026-12-15T21:20:32.272817"
+    },
+    {
+      "id": 1209671,
+      "title": "产品经理",
+      "company": "广州乐牛软件科技有限公司",
+      "brand": "广州乐牛软件科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4p28yw34Od0HxUPaads8Md.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/leniu/144966#/job/97e41f47-0498-4dc8-969d-0cd0e2be9a36",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，计算机、软件工程、信息管理等技术或人工智能相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T01:55:06",
+      "first_seen_at": "2026-12-15T20:00:00.115453",
+      "last_seen_at": "2026-12-15T20:01:52.470380"
+    },
+    {
+      "id": 1199291,
+      "title": "AI咨询工程师-工业制造方向-27校招(J10269)",
+      "company": "北京神舟航天软件技术股份有限公司",
+      "brand": "北京神舟航天软件技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230633301797241782",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "机械工程",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "AI咨询工程师-工业制造方向-27校招(J10269)\n1）2027年应届毕业生，博士及以上学历；",
+      "major_requirement": "2）人工智能、计算机、软件工程、机械工程等相关专业；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI 场景理解能力与技术转化能力",
+        "机器学习、深度学习基本原理",
+        "大语言模型的工作机制与能力边界",
+        "智能体核心要素与设计模式",
+        "主流智能体开发框架",
+        "Python语言",
+        "RAG、智能问数，多智能体协同等场景构建逻辑"
+      ],
+      "posted_at": "2026-12-09T01:35:44",
+      "first_seen_at": "2026-12-09T19:29:43.275539",
+      "last_seen_at": "2026-12-15T19:23:46.462995"
+    },
+    {
+      "id": 1199615,
+      "title": "AI产品经理（航服27年校招）",
+      "company": "中远海运科技股份有限公司",
+      "brand": "中远海运科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230682422381905030",
+      "status": "open",
+      "cities": [
+        "上海",
+        "广州",
+        "深圳",
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工业设计",
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程",
+        "交通运输",
+        "信息管理与信息系统",
+        "物流工程",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "AI产品经理（航服27年校招）",
+      "major_requirement": "计算机科学与技术、软件工程、人工智能、信息管理、工业设计、视觉传达设计、交通运输、航运管理、物流工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流数字化技术应用方向",
+        "人工智能、大模型、云计算、大数据及物联网在航运领域的落地实践",
+        "产品全生命周期管理方法论",
+        "用户研究",
+        "需求分析",
+        "原型设计",
+        "产品迭代",
+        "主流原型与设计工具",
+        "产品文档与原型输出能力",
+        "用户体验设计原则与交互设计规范",
+        "数据分析能力",
+        "数字化工具进行产品数据洞察",
+        "产品商业化与盈利模型设计能力",
+        "跨境业务沟通"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T19:41:05.725730",
+      "last_seen_at": "2026-12-15T19:33:30.479657"
+    },
+    {
+      "id": 1198777,
+      "title": "AI产品经理（航服27年校招）",
+      "company": "中远海运科技股份有限公司",
+      "brand": "中远海运科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230682422381905030",
+      "status": "open",
+      "cities": [
+        "上海",
+        "广州",
+        "深圳",
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工业设计",
+        "人工智能",
+        "计算机科学与技术",
+        "软件工程",
+        "交通运输",
+        "信息管理与信息系统",
+        "物流工程",
+        "视觉传达设计"
+      ],
+      "graduation_requirement": "AI产品经理（航服27年校招）\n应届生",
+      "major_requirement": "计算机科学与技术、软件工程、人工智能、信息管理、工业设计、视觉传达设计、交通运输、航运管理、物流工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流数字化技术应用方向",
+        "人工智能、大模型、云计算、大数据及物联网在航运领域的落地实践",
+        "产品全生命周期管理方法论",
+        "用户研究",
+        "需求分析",
+        "原型设计",
+        "产品迭代",
+        "主流原型与设计工具",
+        "产品文档与原型输出能力",
+        "用户体验设计原则与交互设计规范",
+        "数据分析能力",
+        "运用数字化工具进行产品数据洞察",
+        "产品商业化与盈利模型设计能力",
+        "跨境业务沟通"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T19:05:22.289758",
+      "last_seen_at": "2026-12-15T19:07:57.292978"
+    },
+    {
+      "id": 1197159,
+      "title": "四川安吉物流集团有限公司-数字化BP岗-A000FX",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/hQBDK3RSGqy3pYlEH1ycb9O.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230542619803915073",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "需求分析工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届应届毕业生；2025届和2026届毕业未就业的毕业生（需提供无社保缴纳证明）。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "Excel",
+        "SQL",
+        "数据挖掘",
+        "趋势分析",
+        "需求拆解",
+        "主流信息化系统（如 ERP、WMS、TMS、SCM 等）核心逻辑",
+        "物流 / 供应链行业常见信息化建设场景与落地要点",
+        "信息化项目管理方法",
+        "信息化项目需求调研",
+        "方案对接",
+        "进度跟进",
+        "效果复盘",
+        "技术理解能力",
+        "系统分析",
+        "需求梳理能力",
+        "文档撰写能力"
+      ],
+      "posted_at": "2026-12-08T12:00:00",
+      "first_seen_at": "2026-12-08T19:35:03.126673",
+      "last_seen_at": "2026-12-15T19:24:46.141030"
+    },
+    {
+      "id": 1199722,
+      "title": "AI产品工程师(J13869)",
+      "company": "深圳市智显机器人科技有限公司",
+      "brand": "深圳市智显机器人科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://unilumin.zhiye.com/campus/detail?jobAdId=57a260d8-4089-4226-98be-da91e405100c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "物联网工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制研究生学历，计算机科学与技术、软件工程、人工智能、物联网工程、电子信息、自动化等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "定义问题",
+        "系统思考能力",
+        "产品取舍",
+        "商业意识",
+        "AI 与软硬件产品的基本约束",
+        "模型能力边界",
+        "接口",
+        "响应延迟",
+        "稳定性",
+        "异常处理",
+        "访谈",
+        "观察",
+        "原型",
+        "小规模实验"
+      ],
+      "posted_at": "2026-12-08T05:45:14",
+      "first_seen_at": "2026-12-09T19:47:12.856151",
+      "last_seen_at": "2026-12-15T22:20:32.484056"
+    },
+    {
+      "id": 1194873,
+      "title": "2027届校招-助理IT产品经理-产品方向（无锡）",
+      "company": "雅迪科技集团有限公司",
+      "brand": "雅迪科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QAguK4dsny712frJd30m0TP.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/yadea/26985#/job/8a831619-0ce1-420a-b420-506e7afabfee",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程",
+        "计算机类",
+        "信息管理与信息系统",
+        "工业工程"
+      ],
+      "graduation_requirement": "2027届校招-助理IT产品经理-产品方向（无锡）",
+      "major_requirement": "机械、车辆工程、工业工程、信息管理、计算机等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品研发或信息系统的基本概念",
+        "Office 办公软件"
+      ],
+      "posted_at": "2026-12-07T05:31:38",
+      "first_seen_at": "2026-12-07T19:34:39.107633",
+      "last_seen_at": "2026-12-15T20:50:30.759448"
+    },
+    {
+      "id": 1196259,
+      "title": "27校招-产品经理-用户数据中台",
+      "company": "好未来集团",
+      "brand": "好未来集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://job.tal.com/campus/positions/136bac4c-27c7-4d92-9ddc-fbd148995575",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "数据产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27校招-产品经理-用户数据中台\n应届毕业生，对教育行业感兴趣优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "文档协作能力",
+        "Word",
+        "PPT",
+        "axure工具的使用"
+      ],
+      "posted_at": "2026-12-07T03:16:01",
+      "first_seen_at": "2026-12-07T21:21:58.225824",
+      "last_seen_at": "2026-12-15T20:55:00.802680"
+    },
+    {
+      "id": 1197597,
+      "title": "27校招-产品经理-用户数据中台",
+      "company": "好未来教育",
+      "brand": "好未来教育",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tal/164593#/job/136bac4c-27c7-4d92-9ddc-fbd148995575",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [],
+      "graduation_requirement": "27校招-产品经理-用户数据中台\n应届毕业生，对教育行业感兴趣优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "文档协作能力",
+        "Word",
+        "PPT",
+        "axure工具的使用"
+      ],
+      "posted_at": "2026-12-07T03:14:51",
+      "first_seen_at": "2026-12-08T20:07:52.661020",
+      "last_seen_at": "2026-12-15T20:27:19.125552"
+    },
+    {
+      "id": 1194875,
+      "title": "2027-终端AI产品经理",
+      "company": "鼎桥技术",
+      "brand": "鼎桥技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wQqH83slNYedYOxq63SgX.ico",
+      "company_tags": [],
+      "url": "https://td-tech.zhiye.com/social/detail?jobAdId=58ca8685-b3e3-43aa-9ddf-7569f8b14a5f",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027-终端AI产品经理",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PRD输出",
+        "原型图输出",
+        "AI产品和解决方案的行业需求",
+        "PRD文档",
+        "智能体(ReAct/Plan-and-Execute/Reflection/Memory机制等)",
+        "智能体框架(Dify/Hermes/OpenClaw等)",
+        "SkillS",
+        "MCP",
+        "A2A"
+      ],
+      "posted_at": "2026-12-07T02:44:09",
+      "first_seen_at": "2026-12-07T19:34:49.479929",
+      "last_seen_at": "2026-12-15T22:12:48.746890"
+    },
+    {
+      "id": 1194557,
+      "title": "增长平台产品经理（抖音AI产品人才校招） - 抖音",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7716494349216041269/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "规则抽象与B端落地能力",
+        "业务流程图、交互原型与需求文档",
+        "数据分析与问题排查能力"
+      ],
+      "posted_at": "2026-12-07T01:39:28.916000",
+      "first_seen_at": "2026-12-07T19:18:57.694565",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1194560,
+      "title": "金融风控产品经理 - 国际支付",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7716487919002962229/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融工程",
+        "金融科技",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "产品设计"
+      ],
+      "graduation_requirement": "2027届获得本科及以上学历，计算机、软件工程、产品设计、金融工程、金融科技等相关专业优先；",
+      "major_requirement": "计算机、软件工程、产品设计、金融工程、金融科技等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文档撰写能力",
+        "数据思维",
+        "数据整理与分析",
+        "Excel",
+        "SQL"
+      ],
+      "posted_at": "2026-12-07T01:15:45.035000",
+      "first_seen_at": "2026-12-07T19:18:57.694565",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1194562,
+      "title": "品牌广告产品运营 - 番茄小说",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7716475874686716213/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI、短漫剧、虚拟形象等新兴内容及营销趋势",
+        "商业敏感度",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-07T00:27:57.464000",
+      "first_seen_at": "2026-12-07T19:18:57.694565",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1195647,
+      "title": "应届毕业生（创新业务类）",
+      "company": "苏州东吴财产保险股份有限公司",
+      "brand": "苏州东吴财产保险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3UztYg3sjRbt16sVsVVQ4io.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.szdwcx.com/Joinus?code=GW438000",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学类",
+        "保险学",
+        "法学类",
+        "数学类",
+        "数理基础科学",
+        "统计学类",
+        "车辆工程",
+        "电气工程及其自动化",
+        "计算机类",
+        "安全工程",
+        "工程管理"
+      ],
+      "graduation_requirement": "应届毕业生（创新业务类）",
+      "major_requirement": "数理类（统计、数学等）、经管类（金融、保险、工程管理等）、理工类（计算机、车辆工程、安全工程、电气工程及其自动化等）、法学类等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "工作经验：无",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品设计",
+        "数据分析基础"
+      ],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-07T20:43:35.776311",
+      "last_seen_at": "2026-12-15T20:52:38.743234"
+    },
+    {
+      "id": 1192411,
+      "title": "【27届校招】海外渠道培训及运营数字化培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7715260059631274278/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": 3,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "【27届校招】海外渠道培训及运营数字化培训生\n经验：应届毕业生，或 3 年以内相关工作经验。",
+      "major_requirement": "学历：本科及以上；计算机、软件工程、信息管理、统计学、数学等相关专业优先。\n专业背景：具备人工智能或 IT 相关技术教育背景。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "经验：应届毕业生，或 3 年以内相关工作经验。",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "系统架构与系统间集成关系",
+        "需求拆解",
+        "SQL 取数",
+        "BI 工具完成建模与呈现",
+        "数据处理与分析能力",
+        "产品化思维",
+        "英语可作为工作语言"
+      ],
+      "posted_at": "2026-12-03T17:54:04.448000",
+      "first_seen_at": "2026-12-04T19:50:25.113551",
+      "last_seen_at": "2026-12-15T19:36:24.441917"
+    },
+    {
+      "id": 1192402,
+      "title": "【27届校招】海外渠道培训及运营数字化培训生",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7715260059631274278/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": 3,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "【27届校招】海外渠道培训及运营数字化培训生\n经验：应届毕业生，或 3 年以内相关工作经验。",
+      "major_requirement": "计算机、软件工程、信息管理、统计学、数学等相关专业优先。\n专业背景：具备人工智能或 IT 相关技术教育背景。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "应届毕业生，或 3 年以内相关工作经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "系统架构与系统间集成关系",
+        "需求拆解",
+        "SQL 取数",
+        "BI 工具完成建模与呈现",
+        "产品化思维",
+        "英语可作为工作语言"
+      ],
+      "posted_at": "2026-12-03T17:54:04.448000",
+      "first_seen_at": "2026-12-04T19:50:10.947744",
+      "last_seen_at": "2026-12-15T19:36:05.665136"
+    },
+    {
+      "id": 1192194,
+      "title": "2027届产品培训生",
+      "company": "中国—东盟信息港股份有限公司",
+      "brand": "中国—东盟信息港",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1P1Owj1w1Tza3m2dwOSZ65Q.png",
+      "company_tags": [
+        "soe",
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229944345975849809",
+      "status": "open",
+      "cities": [
+        "南宁",
+        "北京",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "南宁"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "数学类",
+        "统计学",
+        "人工智能",
+        "计算机类",
+        "大数据管理与应用",
+        "工商管理",
+        "市场营销"
+      ],
+      "graduation_requirement": "2027届产品培训生\n2027届本硕毕业生，计算机、人工智能、大数据、统计学、数学、市场营销、经济学、金融学、工商管理等相关专业，英语六级或同等级及以上水平",
+      "major_requirement": "计算机、人工智能、大数据、统计学、数学、市场营销、经济学、金融学、工商管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "英语六级或同等级及以上水平",
+        "AI工具"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T19:35:11.880382",
+      "last_seen_at": "2026-12-15T19:28:12.125139"
+    },
+    {
+      "id": 1188650,
+      "title": "集成应用工程师",
+      "company": "厦门海辰储能科技股份有限公司",
+      "brand": "厦门海辰储能科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gYuPJ1BLWyT14ukgA1ZulIf.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229794994393711260",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "储能科学与工程",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电气工程及其自动化 / 电力系统及其自动化 / 储能科学与工程 / 新能源科学与工程 / 电力电子及其自动化",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语流利听说读写",
+        "储能系统架构",
+        "BMS/PCS/EMS",
+        "电气电力电子相关知识"
+      ],
+      "posted_at": "2026-12-03T15:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1188648,
+      "title": "区域产品经理（澳亚非）",
+      "company": "厦门海辰储能科技股份有限公司",
+      "brand": "厦门海辰储能科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gYuPJ1BLWyT14ukgA1ZulIf.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229795176208405053",
+      "status": "open",
+      "cities": [
+        "厦门"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "新能源科学与工程",
+        "储能科学与工程",
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气工程及其自动化 / 电力系统及其自动化 / 储能科学与工程 / 新能源科学与工程 / 电力电子及其自动化",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语可以流利听说读写",
+        "储能系统架构、BMS/PCS/EMS 或电气电力电子相关知识"
+      ],
+      "posted_at": "2026-12-03T15:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1191606,
+      "title": "27届校招-产品经理（北京）(J15294)",
+      "company": "转转",
+      "brand": "转转",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QMr5p2Mp8fN1loDT2ubnZ0.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://zhuanzhuan.zhiye.com/campus/detail?jobAdId=4d5e6dd8-92cc-46a2-8260-6b3afb96d008",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届校招-产品经理（北京）(J15294)\n2027届全日制本科及以上学历，限理工科专业学生",
+      "major_requirement": "2027届全日制本科及以上学历，限理工科专业学生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑分析能力",
+        "结构化思维",
+        "数据意识"
+      ],
+      "posted_at": "2026-12-03T12:35:47",
+      "first_seen_at": "2026-12-03T20:13:03.035685",
+      "last_seen_at": "2026-12-15T22:32:21.503215"
+    },
+    {
+      "id": 1185150,
+      "title": "伊利2027届校招-人力培训生（总部-数字化）",
+      "company": "伊利股份",
+      "brand": "伊利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=536930",
+      "status": "open",
+      "cities": [
+        "呼和浩特"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "呼和浩特"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "社会学",
+        "心理学",
+        "人工智能",
+        "计算机类",
+        "工商管理"
+      ],
+      "graduation_requirement": "伊利2027届校招-人力培训生（总部-数字化）",
+      "major_requirement": "专业不限，社会学、心理学、计算机、人工智能、工商管理等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级",
+        "产品思维",
+        "运营思维"
+      ],
+      "posted_at": "2026-12-03T07:37:25",
+      "first_seen_at": "2026-12-03T16:17:34.557735",
+      "last_seen_at": "2026-12-15T19:01:17.898807"
+    },
+    {
+      "id": 1184599,
+      "title": "2027-校招-RTE产品经理",
+      "company": "声网",
+      "brand": "声网",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3C31Zx3XcmYK2C4OrP1J3WHc.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/agora/4789#/job/a072f24e-e5ea-4f7b-9187-427297abfcaf",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027-校招-RTE产品经理\n计算机、通信、软件工程等相关专业，2027 届应届毕业生；",
+      "major_requirement": "计算机、通信、软件工程等相关专业，2027 届应届毕业生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "音视频技术",
+        "平台 API",
+        "各类 AI 工具（大模型、AI 数据分析、AI 文档助手等）",
+        "沟通表达能力",
+        "市场洞察力"
+      ],
+      "posted_at": "2026-12-02T02:58:49",
+      "first_seen_at": "2026-12-03T16:10:57.606008",
+      "last_seen_at": "2026-12-15T21:05:41.289299"
+    },
+    {
+      "id": 1185244,
+      "title": "车云中台开发员【2027博士招聘】",
+      "company": "中国一汽",
+      "brand": "中国一汽",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b0f7b0761ebd57a0a6c6eb6&recruitType=1",
+      "status": "open",
+      "cities": [
+        "长春"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "长春"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "数据产品经理",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "车云中台开发员【2027博士招聘】",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常用的数据建模方法",
+        "各类数据分析工具",
+        "数据生产流程",
+        "数据仓库技术"
+      ],
+      "posted_at": "2026-12-02T01:57:25",
+      "first_seen_at": "2026-12-03T16:08:22.948385",
+      "last_seen_at": "2026-12-15T19:54:41.338436"
+    },
+    {
+      "id": 1185003,
+      "title": "车辆相关产品经理",
+      "company": "航天科技控股集团股份有限公司",
+      "brand": "航天科技控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
+      "company_tags": [
+        "unicorn",
+        "listed",
+        "ai_startup"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229669177655300087",
+      "status": "open",
+      "cities": [
+        "贵阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "贵州",
+          "city": "贵阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "机械工程类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品思维"
+      ],
+      "posted_at": "2026-12-02T01:00:00",
+      "first_seen_at": "2026-12-03T16:17:35.787808",
+      "last_seen_at": "2026-12-15T19:15:15.567509"
+    },
+    {
+      "id": 1184185,
+      "title": "车辆相关产品经理",
+      "company": "航天科技控股集团股份有限公司",
+      "brand": "航天科技控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sXYt53tPqe71RfaGL187U3W.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229669177655300087",
+      "status": "open",
+      "cities": [
+        "贵阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "贵州",
+          "city": "贵阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士，机械工程类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品思维"
+      ],
+      "posted_at": "2026-12-02T01:00:00",
+      "first_seen_at": "2026-12-03T16:06:09.315116",
+      "last_seen_at": "2026-12-15T19:08:35.124375"
+    },
+    {
+      "id": 1186222,
+      "title": "新业务孵化岗",
+      "company": "北电数智",
+      "brand": "北电数智",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3DHM7A3g6bPdOPPf18DgIu.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://caz6yhvgk5z.jobs.feishu.cn/bedi/position/7714266821508319524/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "人工智能",
+        "计算机类",
+        "工商管理",
+        "公共管理类"
+      ],
+      "graduation_requirement": "2027届本科及以上应届毕业生",
+      "major_requirement": "专业不限；计算机、人工智能、经济学、工商管理、公共管理等相关专业优先；有复合背景者优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "结构化假设与验证的思维习惯",
+        "沟通与推动能力",
+        "AI产业的商业逻辑"
+      ],
+      "posted_at": "2026-12-01T01:42:19.469000",
+      "first_seen_at": "2026-12-03T16:37:58.761779",
+      "last_seen_at": "2026-12-15T19:28:03.429138"
+    },
+    {
+      "id": 1184926,
+      "title": "支付应用产品经理 - 财经业务",
+      "company": "抖音集团",
+      "brand": "抖音集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7714266491877214517/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "用户体验意识",
+        "跨团队协同和沟通能力"
+      ],
+      "posted_at": "2026-12-01T01:36:07.635000",
+      "first_seen_at": "2026-12-03T16:11:38.968709",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1184927,
+      "title": "用户增长运营产品经理 - 财经业务",
+      "company": "抖音集团",
+      "brand": "抖音集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7714263201006323973/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "1、2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有运营经验，有金融支付、电商、生活服务等相关行业的用户增长运营经验优先",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "策略能力",
+        "数据敏感度",
+        "逻辑思维能力",
+        "资源整合能力",
+        "沟通、谈判能力",
+        "跨部门共建能力"
+      ],
+      "posted_at": "2026-12-01T01:26:27.944000",
+      "first_seen_at": "2026-12-03T16:11:38.968709",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1201100,
+      "title": "产品岗00160982",
+      "company": "思特奇",
+      "brand": "思特奇",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xyzp.myyule.com#/recruit/recruitDetail?dynamicId=2127633393579302912",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品策划",
+        "运营",
+        "市场推广",
+        "开发",
+        "项目管理能力"
+      ],
+      "posted_at": "2026-11-30T21:18:25",
+      "first_seen_at": "2026-12-09T21:24:57.568133",
+      "last_seen_at": "2026-12-15T19:53:15.197601"
+    },
+    {
+      "id": 1183263,
+      "title": "保险产品经理",
+      "company": "货拉拉",
+      "brand": "货拉拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/huolalahr/98660#/job/ffde715e-8712-4e16-a1b3-d4db63205edc",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学",
+        "保险学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_requirement": "保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "PRD 撰写",
+        "原型设计（Axure/Figma 等）",
+        "平台/撮合型产品思维"
+      ],
+      "posted_at": "2026-11-30T16:06:39",
+      "first_seen_at": "2026-11-30T21:46:04.683025",
+      "last_seen_at": "2026-12-15T20:31:19.281840"
+    },
+    {
+      "id": 1183262,
+      "title": "保险产品经理",
+      "company": "货拉拉",
+      "brand": "货拉拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/huolalahr/98660#/job/ffde715e-8712-4e16-a1b3-d4db63205edc",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学",
+        "保险学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "PRD 撰写",
+        "原型设计（Axure/Figma 等）",
+        "平台/撮合型产品思维"
+      ],
+      "posted_at": "2026-11-30T16:06:39",
+      "first_seen_at": "2026-11-30T21:46:04.272431",
+      "last_seen_at": "2026-12-15T20:31:17.001842"
+    },
+    {
+      "id": 1183261,
+      "title": "保险产品经理",
+      "company": "货拉拉",
+      "brand": "货拉拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/huolalahr/98660#/job/ffde715e-8712-4e16-a1b3-d4db63205edc",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学",
+        "保险学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "PRD 撰写",
+        "原型设计（Axure/Figma 等）",
+        "平台/撮合型产品思维"
+      ],
+      "posted_at": "2026-11-30T16:06:39",
+      "first_seen_at": "2026-11-30T21:46:03.979466",
+      "last_seen_at": "2026-12-15T20:31:14.693323"
+    },
+    {
+      "id": 1183260,
+      "title": "保险产品经理",
+      "company": "货拉拉",
+      "brand": "货拉拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/huolalahr/98660#/job/ffde715e-8712-4e16-a1b3-d4db63205edc",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学",
+        "保险学",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "2027 届全日制统招本科及以上学历，保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_requirement": "保险学、金融学、计算机、信息管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析",
+        "PRD 撰写",
+        "原型设计（Axure/Figma 等）",
+        "平台/撮合型产品思维"
+      ],
+      "posted_at": "2026-11-30T16:06:39",
+      "first_seen_at": "2026-11-30T21:45:49.403014",
+      "last_seen_at": "2026-12-15T21:10:27.041549"
+    },
+    {
+      "id": 1188706,
+      "title": "产品经理（官方ETC）",
+      "company": "河南省视博电子股份有限公司",
+      "brand": "河南省视博电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229505658871877623",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "计算机类",
+        "设计学类"
+      ],
+      "graduation_requirement": "应届本科及以上学历",
+      "major_requirement": "专业不限，计算机、经管、设计类相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "skills": [
+        "需求理解",
+        "逻辑分析能力"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1183701,
+      "title": "AI产品经理（成都）【2027届秋招】(J73294)",
+      "company": "贝壳",
+      "brand": "贝壳",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oZJgc3AELa3WWAgi1pU7rf.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://ke.zhiye.com/campus/detail?jobAdId=c27cbd42-a581-4261-bb38-168888f19b97",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "统计学",
+        "数据科学",
+        "人工智能",
+        "计算机类",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "AI产品经理（成都）【2027届秋招】(J73294)\n硕士及以上学历，毕业时间：2026年9月-2027年8月，专业不限，计算机、数据科学、人工智能、统计学、信息管理等相关专业优先；",
+      "major_requirement": "专业不限，计算机、数据科学、人工智能、统计学、信息管理等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据处理与分析能力",
+        "搭建指标体系",
+        "分析业务数据与过程日志",
+        "大模型、智能识别、知识检索等技术的基本原理与适用边界",
+        "Prompt、RAG、Agent等应用方法"
+      ],
+      "posted_at": "2026-11-30T15:17:45",
+      "first_seen_at": "2026-11-30T23:06:10.558622",
+      "last_seen_at": "2026-12-15T21:38:19.449425"
+    },
+    {
+      "id": 1179004,
+      "title": "车周商品硬件产品经理(J14530)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=a704ec06-b119-4253-9391-c4c733f9f02f",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "硬件产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "工业设计",
+        "车辆工程",
+        "电子信息类",
+        "自动化",
+        "供应链管理"
+      ],
+      "graduation_requirement": "2027届硕士及以上学历，车辆工程、机械、工业设计、电子信息、自动化、供应链、产品管理相关专业；能连续实习 3 个月及以上，每周≥4 天，可到岗优先",
+      "major_requirement": "2027届硕士及以上学历，车辆工程、机械、工业设计、电子信息、自动化、供应链、产品管理相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [
+        "基础硬件 / 结构常识",
+        "注塑",
+        "模具",
+        "电子硬件",
+        "车载 3C",
+        "车规基础概念",
+        "BOM",
+        "规格参数",
+        "Excel（VLOOKUP、数据透视）",
+        "PPT"
+      ],
+      "posted_at": "2026-11-27T18:44:20",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1179003,
+      "title": "整车产品经理（战略）(J14529)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=69ec1464-2b88-453f-93c9-3900c9c378dd",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "统计学类",
+        "车辆工程",
+        "管理科学与工程类",
+        "市场营销"
+      ],
+      "graduation_requirement": "2027届硕士及以上学历，车辆工程、经济、管理、统计、市场营销等相关专业；",
+      "major_requirement": "2027届硕士及以上学历，车辆工程、经济、管理、统计、市场营销等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [
+        "商业分析能力",
+        "Excel等数据分析工具",
+        "撰写高质量研究报告"
+      ],
+      "posted_at": "2026-11-27T18:44:20",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1179002,
+      "title": "整车产品经理（车型）(J14528)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=aedae03a-c0ca-456b-910d-58338c57b79c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "工业设计",
+        "车辆工程",
+        "管理科学与工程类",
+        "市场营销"
+      ],
+      "graduation_requirement": "2027届硕士及以上，车辆工程、机械、工业设计、市场营销、经济/管理等相关专业；",
+      "major_requirement": "2027届硕士及以上，车辆工程、机械、工业设计、市场营销、经济/管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [
+        "主流车型与价格带",
+        "数据分析能力",
+        "Excel"
+      ],
+      "posted_at": "2026-11-27T18:44:20",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1179001,
+      "title": "座舱产品经理（软件）(J14527)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=2f21b96b-cdd0-48bd-9fdd-6900a8b744cc",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "心理学",
+        "工业设计",
+        "电子信息类",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027届本科及以上，计算机、软件工程、人机交互、心理学、工业设计、电子信息等相关专业；",
+      "major_requirement": "2027届本科及以上，计算机、软件工程、人机交互、心理学、工业设计、电子信息等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Android或车机系统基础",
+        "AI Agent、大模型应用",
+        "驾照"
+      ],
+      "posted_at": "2026-11-27T18:44:20",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1179000,
+      "title": "座舱产品经理（硬件）(J14526)",
+      "company": "北京汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/YFs933pcGEs37KQ17Lnzl2.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://baicgroup.zhiye.com/social/detail?jobAdId=bb28facc-8dcb-4b46-bb91-28ebc3fba3f0",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "硬件产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "声学",
+        "机械电子工程",
+        "工业设计",
+        "车辆工程",
+        "材料类"
+      ],
+      "graduation_requirement": "2027届硕士及以上，车辆工程、工业设计、机械电子、人机工程、声学、材料等相关专业",
+      "major_requirement": "2027届硕士及以上，车辆工程、工业设计、机械电子、人机工程、声学、材料等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "人机工程基础",
+        "硬件开发流程",
+        "沟通推动能力"
+      ],
+      "posted_at": "2026-11-27T18:44:20",
+      "first_seen_at": "2026-11-27T22:18:53.284530",
+      "last_seen_at": "2026-12-15T20:05:26.028227"
+    },
+    {
+      "id": 1178012,
+      "title": "初级产品经理",
+      "company": "TCL智家",
+      "brand": "TCL",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/P88d24tQ2SZ1H73VK4fcdqz.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sc.hotjob.cn/wt/TCL/web/index?brandCode=1&recruitType=1#postId=741802",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "英语",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科或以上学历，市场营销，AI，英语等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "报告撰写及呈现能力",
+        "英语可作为工作语言"
+      ],
+      "posted_at": "2026-11-27T11:02:31",
+      "first_seen_at": "2026-11-27T20:26:43.373444",
+      "last_seen_at": "2026-12-15T19:05:29.133490"
+    },
+    {
+      "id": 1178039,
+      "title": "校招 - 智能座舱产品经理",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7712791484353923347/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校生，专业不限",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T10:14:59.224000",
+      "first_seen_at": "2026-11-27T20:31:52.835269",
+      "last_seen_at": "2026-12-15T19:25:12.257816"
+    },
+    {
+      "id": 1178019,
+      "title": "校招 - 智能座舱产品经理",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7712791484353923347/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校生，专业不限",
+      "major_requirement": "本科及以上学历在校生，专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T10:14:59.224000",
+      "first_seen_at": "2026-11-27T20:30:01.990608",
+      "last_seen_at": "2026-12-15T19:24:12.027726"
+    },
+    {
+      "id": 1176496,
+      "title": "内容推荐策略运营 - 抖音生态",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7712787319132244229/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学类",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届获得本科及以上学历，专业不限，计算机/统计/数学等相关专业优先；",
+      "major_requirement": "专业不限，计算机/统计/数学等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析与逻辑思维能力",
+        "大模型相关能力",
+        "推荐机制与算法基本原理",
+        "抽象与体系化能力",
+        "跨团队沟通协作能力",
+        "AI应用能力"
+      ],
+      "posted_at": "2026-11-27T09:54:05.276000",
+      "first_seen_at": "2026-11-27T19:00:20.968254",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1178671,
+      "title": "青岛-管培生（个客产品管理/风控方向）（2027）",
+      "company": "太保财险",
+      "brand": "太保财险",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nNaMCclxFq1ARpbX1iIw5U.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/cpicproperty/172531#/job/0681e3c3-ddd9-49c0-8085-e1277dbfdb70",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "精算学",
+        "法律英语",
+        "数学类",
+        "统计学类",
+        "车辆工程",
+        "汽车服务工程",
+        "智能车辆工程",
+        "新能源汽车工程",
+        "新能源科学与工程",
+        "电气工程及其自动化",
+        "人工智能",
+        "自动化",
+        "物联网工程",
+        "医学"
+      ],
+      "graduation_requirement": "青岛-管培生（个客产品管理/风控方向）（2027）",
+      "major_requirement": "本科及以上，车辆工程、汽车服务工程、工程机械、精算、数学、统计、医学、法律、新能源汽车工程、电气工程及其自动化、新能源科学与工程、智能车辆工程、物联网工程、自动化、人工智能专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "学习能力",
+        "系统思维能力",
+        "分析能力"
+      ],
+      "posted_at": "2026-11-27T09:44:49",
+      "first_seen_at": "2026-11-27T21:26:59.007807",
+      "last_seen_at": "2026-12-15T19:10:21.293501"
+    },
+    {
+      "id": 1177817,
+      "title": "支付产品经理-拉美地区",
+      "company": "度小满科技（北京）有限公司",
+      "brand": "度小满科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://campus.duxiaoman.com/051736/position/7712735254494185766/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "西班牙语"
+      ],
+      "graduation_requirement": "学历背景：本科及以上学历的应届毕业生，西班牙语专业优先。",
+      "major_requirement": "学历背景：本科及以上学历的应届毕业生，西班牙语专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语、西班牙语均能够作为工作语言",
+        "听说读写能力",
+        "独立阅读英文及西班牙文业务资料、技术文档",
+        "逻辑分析能力",
+        "业务理解能力",
+        "产品设计意识",
+        "问题分析与解决能力",
+        "互联网产品技术架构",
+        "API、HTTP、JSON 等基础技术概念",
+        "技术文档阅读能力"
+      ],
+      "posted_at": "2026-11-27T06:34:19.734000",
+      "first_seen_at": "2026-11-27T20:01:07.291353",
+      "last_seen_at": "2026-12-15T20:42:40.066967"
+    },
+    {
+      "id": 1176509,
+      "title": "模型数据策略与评测产品经理（Seedance） - AI数据与安全",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7712701296005581061/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届获得本科及以上学历；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "模型评测",
+        "训练数据策略",
+        "数据科学",
+        "AI产品",
+        "图像／视频生成模型的基本原理及训练流程",
+        "统计分析与实验设计能力",
+        "Python",
+        "SQL",
+        "数据分析",
+        "英语可作为工作语言",
+        "快速学习能力"
+      ],
+      "posted_at": "2026-11-27T04:28:45.861000",
+      "first_seen_at": "2026-11-27T19:00:20.968254",
+      "last_seen_at": "2026-12-15T19:12:29.820189"
+    },
+    {
+      "id": 1178783,
+      "title": "校招-国际化饮料产品经理",
+      "company": "元气森林",
+      "brand": "元气森林",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://k11pnjpvz1.jobs.feishu.cn/352020/position/7712664159569529098/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招-国际化饮料产品经理",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文作为工作语言"
+      ],
+      "posted_at": "2026-11-27T02:01:35.139000",
+      "first_seen_at": "2026-11-27T21:34:00.597506",
+      "last_seen_at": "2026-12-15T19:15:56.590469"
+    },
+    {
+      "id": 1182845,
+      "title": "产品经理-2027校招岗位-南昌岗",
+      "company": "太极计算机股份有限公司",
+      "brand": "太极计算机",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228899722218180593",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "产品经理-2027校招岗位-南昌岗",
+      "major_requirement": "计算机、软件工程、电子信息、人工智能等相关专业硕士研究生及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "需求拆解能力",
+        "智能化工具的应用",
+        "Axure、Visio等原型设计及流程图绘制工具",
+        "文档撰写能力",
+        "跨部门协作能力"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-30T21:15:12.701659",
+      "last_seen_at": "2026-12-15T19:09:19.501140"
+    },
+    {
+      "id": 1182844,
+      "title": "开发工程师-2027校招岗位-重庆岗",
+      "company": "太极计算机股份有限公司",
+      "brand": "太极计算机",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228900581614292981",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "开发工程师-2027校招岗位-重庆岗",
+      "major_requirement": "计算机、软件工程、电子信息、人工智能等相关专业硕士研究生及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "智能化工具的应用",
+        "Axure、Visio等原型设计及流程图绘制工具",
+        "需求拆解能力",
+        "文档撰写能力"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-30T21:15:12.701659",
+      "last_seen_at": "2026-12-15T19:09:19.501140"
+    },
+    {
+      "id": 1182843,
+      "title": "产品经理-2027校招岗位-重庆岗",
+      "company": "太极计算机股份有限公司",
+      "brand": "太极计算机",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228900891976011781",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "产品经理-2027校招岗位-重庆岗",
+      "major_requirement": "计算机、软件工程、电子信息、人工智能等相关专业硕士研究生及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "需求拆解能力",
+        "智能化工具的应用",
+        "Axure、Visio等原型设计及流程图绘制工具",
+        "文档撰写能力"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-30T21:15:12.701659",
+      "last_seen_at": "2026-12-15T19:09:19.501140"
+    },
+    {
+      "id": 1178756,
+      "title": "产品经理（交安27年校招）",
+      "company": "中远海运科技股份有限公司",
+      "brand": "中远海运科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228907459282997242",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "理学",
+        "工学"
+      ],
+      "graduation_requirement": "产品经理（交安27年校招）",
+      "major_requirement": "硕士研究生及以上学历，理学、工学等相关专业；有智能制造、工厂数字化相关研究或项目经历者优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求拆解",
+        "业务理解能力",
+        "产品方案、需求文档撰写",
+        "原型设计",
+        "基础数据分析能力",
+        "Axure、墨刀等原型设计工具",
+        "PPT、Excel",
+        "大模型、AI、数字孪生、工业仿真等技术基础"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-27T21:30:55.508853",
+      "last_seen_at": "2026-12-15T19:33:30.479657"
+    },
+    {
+      "id": 1178118,
+      "title": "产品经理（交安27年校招）",
+      "company": "中远海运科技股份有限公司",
+      "brand": "中远海运科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228907459282997242",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "理学",
+        "工学"
+      ],
+      "graduation_requirement": "产品经理（交安27年校招）",
+      "major_requirement": "硕士研究生及以上学历，理学、工学等相关专业；有智能制造、工厂数字化相关研究或项目经历者优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "业务理解能力",
+        "结构化思维",
+        "产品方案",
+        "需求文档撰写",
+        "原型设计",
+        "基础数据分析能力",
+        "多方沟通协调",
+        "Axure、墨刀等原型设计工具",
+        "PPT、Excel",
+        "大模型、AI、数字孪生、工业仿真等技术基础"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-27T20:37:18.983462",
+      "last_seen_at": "2026-12-15T19:07:57.292978"
+    },
+    {
+      "id": 1177772,
+      "title": "穗彩管培生",
+      "company": "天音控股",
+      "brand": "天音控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GKbMa3LOQYt49knU3Nzd6i.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.chinatelling.com/module/job/Details.aspx?jobid=125",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "统计学类",
+        "计算机类",
+        "市场营销"
+      ],
+      "graduation_requirement": "2027 届本科及以上，计算机、统计、经管、市场营销等专业优先",
+      "major_requirement": "计算机、统计、经管、市场营销等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础数据分析能力",
+        "Excel"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-27T19:53:27.317910",
+      "last_seen_at": "2026-12-15T20:30:21.270929"
+    },
+    {
+      "id": 1176340,
+      "title": "张家港产品管理工程师（2027届）(J11752)",
+      "company": "新点软件",
+      "brand": "新点软件",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://epoint.zhiye.com/campus/detail?jobAdId=ab1b905d-a280-4cbe-a043-c7febb7148d3",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "张家港产品管理工程师（2027届）(J11752)",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "人机交互、产品体验、用户研究领域知识",
+        "思维导图、原型图等设计工具",
+        "office、wps等文档工具",
+        "业务条线的业务知识和发展形势",
+        "行业政策、动态的解读能力",
+        "产品和项目的分析规划能力",
+        "文档编写能力"
+      ],
+      "posted_at": "2026-11-26T16:15:23",
+      "first_seen_at": "2026-11-26T23:11:50.128916",
+      "last_seen_at": "2026-12-15T21:02:50.036628"
+    },
+    {
+      "id": 1176209,
+      "title": "Offer直通车-产品岗位",
+      "company": "万兴科技",
+      "brand": "万兴科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3OdSpozwcPz41Fny72FDHu4.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wondersharecampus.zhiye.com/campus/detail?jobAdId=5c40eac9-4026-4630-aefb-528d67f5ff34",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届本 / 硕 / 博应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-26T09:17:11",
+      "first_seen_at": "2026-11-26T22:49:02.732356",
+      "last_seen_at": "2026-12-15T22:30:47.954592"
+    },
+    {
+      "id": 1173008,
+      "title": "27届-产品管理工程师",
+      "company": "精智达",
+      "brand": "精智达",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/40xME0SZtOk1dF3Fuj0oC5.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/seichitech/140888#/job/b3604794-95ab-4e90-8637-5db885822a70",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "微电子科学与工程",
+        "信息工程"
+      ],
+      "graduation_requirement": "27届-产品管理工程师",
+      "major_requirement": "本科及以上；微电子，EE，信息工程，半导体物理相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13,
+      "salary_max": 20,
+      "skills": [
+        "文档归纳与整理能力",
+        "办公软件",
+        "英语六级",
+        "英语读写能力",
+        "阅读英文技术文档"
+      ],
+      "posted_at": "2026-11-25T15:55:44",
+      "first_seen_at": "2026-11-25T21:36:53.227965",
+      "last_seen_at": "2026-12-15T20:25:00.695940"
+    },
+    {
+      "id": 1172160,
+      "title": "产品专员",
+      "company": "中免日上互联科技有限公司",
+      "brand": "中免日上互联科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228648257503366883",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "社会学",
+        "心理学",
+        "工业设计",
+        "电子信息类",
+        "计算机科学与技术",
+        "软件工程",
+        "数字媒体技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上，计算机科学、软件工程、电子信息、心理学、社会学、工业设计、交互设计、数字媒体技术等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑分析",
+        "用户同理心",
+        "商业敏感度",
+        "互联网产品",
+        "Axure",
+        "Figma",
+        "数据意识"
+      ],
+      "posted_at": "2026-11-25T11:11:11",
+      "first_seen_at": "2026-11-25T20:32:05.724603",
+      "last_seen_at": "2026-12-15T19:20:55.744353"
+    },
+    {
+      "id": 1171719,
+      "title": "数字经济\n产品经理",
+      "company": "新华网股份有限公司",
+      "brand": "新华网",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_tags": [
+        "soe",
+        "internet",
+        "listed"
+      ],
+      "url": "https://job.xinhua-news.cn/gw?jobID=68c88c16-5a26-483a-8985-b1efa7f0fc0d",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "电子科学与技术",
+        "计算机科学与技术",
+        "智能科学与技术",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求\n管理科学与工程(1201）\n计算机科学与技术(0812）\n智能科学与技术（1405）\n信息与通信工程(0810）\n电子科学与技术(0809）\n控制科学与工程(0811）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品思维能力",
+        "逻辑思维能力",
+        "沟通能力",
+        "项目统筹能力",
+        "执行能力",
+        "大学英语六级425分及以上",
+        "雅思6分及以上",
+        "托福85分及以上"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T19:50:18.628620",
+      "last_seen_at": "2026-12-11T12:03:34.147668"
+    },
+    {
+      "id": 1171715,
+      "title": "产品经理",
+      "company": "新华网股份有限公司",
+      "brand": "新华网",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_tags": [
+        "soe",
+        "internet",
+        "listed"
+      ],
+      "url": "https://job.xinhua-news.cn/gw?jobID=413a4598-790d-4a05-824c-029f7fe46234",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "统计学",
+        "工学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统计学（0714）\n工学类(08)\n管理科学与工程（1201）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大模型、Agent、RAG、知识库及模型评测基本原理",
+        "大学英语六级425分及以上",
+        "雅思6分及以上",
+        "托福85分及以上"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T19:50:18.628620",
+      "last_seen_at": "2026-12-11T12:03:21.982866"
+    },
+    {
+      "id": 1170980,
+      "title": "【2027校招】产品经理（Trust&Safety）-rednote国际化",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/21999",
+      "status": "open",
+      "cities": [
+        "信阳",
+        "上海",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "法学",
+        "社会学",
+        "传播学",
+        "数据科学",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "【2027校招】产品经理（Trust&Safety）-rednote国际化",
+      "major_requirement": "计算机、人工智能、数据科学、人机交互、法学、社会学、传播学等相关背景。\n无论你的专业背景如何",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "无论你是否有过互联网产品的实战经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "LLM / Agent 的能力与边界",
+        "用户同理心",
+        "系统化思维",
+        "结构化表达",
+        "跨团队推动能力",
+        "数据驱动思维"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T19:07:39.543280",
+      "last_seen_at": "2026-12-15T20:29:11.121796"
+    },
+    {
+      "id": 1170294,
+      "title": "AI产品策划助理（27届校招）",
+      "company": "多益网络有限公司",
+      "brand": "多益网络",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228522744717774565",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "广州",
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "AI产品策划助理（27届校招）",
+      "major_requirement": "专业不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 170000,
+      "salary_max": 225000,
+      "skills": [
+        "主流AI工具"
+      ],
+      "posted_at": "2026-11-24T00:00:00",
+      "first_seen_at": "2026-11-25T19:00:17.252539",
+      "last_seen_at": "2026-12-15T20:56:57.242570"
+    },
+    {
+      "id": 1168402,
+      "title": "游戏数值策划（27届）",
+      "company": "广州小丑鱼信息科技有限公司",
+      "brand": "广州小丑鱼信息科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pre182pTXUl22QnTI1hhB5z.png",
+      "company_tags": [],
+      "url": "https://xz.gznemo.com/recruitInfo?pid=35",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "游戏策划/制作",
+      "category_l3": "游戏数值策划",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "数学与应用数学",
+        "统计学"
+      ],
+      "graduation_requirement": "游戏数值策划（27届）",
+      "major_requirement": "本科及以上学历，数学、统计学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市面主流游戏"
+      ],
+      "posted_at": "2026-11-24T00:00:00",
+      "first_seen_at": "2026-11-24T20:15:26.027894",
+      "last_seen_at": "2026-12-15T20:41:15.537512"
+    },
+    {
+      "id": 1163979,
+      "title": "AI解决方案岗",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=5e4d5de913ed392a927895e068d71281",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Agent搭建经验",
+        "AI基础知识",
+        "深度学习",
+        "机器学习",
+        "LLM",
+        "NLP",
+        "搜索技术",
+        "AI模型训练数据标注",
+        "算法优化",
+        "Prompt工程",
+        "RAG架构",
+        "Harness工程",
+        "产品前端功能及用户体验设计",
+        "后端平台设计",
+        "数据分析能力",
+        "业务理解能力",
+        "项目管理能力"
+      ],
+      "posted_at": "2026-11-23T18:22:02",
+      "first_seen_at": "2026-11-23T19:08:02.898265",
+      "last_seen_at": "2026-12-15T20:47:14.366969"
+    },
+    {
+      "id": 1166386,
+      "title": "业务设计（业主服务方向）【2027届秋招】(J73242)",
+      "company": "贝壳",
+      "brand": "贝壳",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oZJgc3AELa3WWAgi1pU7rf.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://ke.zhiye.com/campus/detail?jobAdId=dd4111e5-e22c-4bf1-ae04-41a78a5b15be",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "数学类",
+        "心理学类",
+        "计算机类",
+        "管理科学与工程类",
+        "工业工程"
+      ],
+      "graduation_requirement": "业务设计（业主服务方向）【2027届秋招】(J73242)\n本科及以上学历，毕业时间：2026年9月-2027年8月，专业不限，经济、管理、心理、计算机、数学、工业工程等相关专业优先；",
+      "major_requirement": "专业不限，经济、管理、心理、计算机、数学、工业工程等相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑分析",
+        "结构化表达",
+        "快速学习能力",
+        "沟通协作能力",
+        "大模型",
+        "信息梳理",
+        "分析推演",
+        "原型或轻量代码构建"
+      ],
+      "posted_at": "2026-11-23T17:25:44",
+      "first_seen_at": "2026-11-23T23:08:43.855772",
+      "last_seen_at": "2026-12-15T21:38:19.449425"
+    },
+    {
+      "id": 1168288,
+      "title": "平台产品经理",
+      "company": "网易互娱",
+      "brand": "网易互娱",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
+      "company_tags": [],
+      "url": "https://campus.game.163.com/app/detail/index?id=4881&projectId=104",
+      "status": "open",
+      "cities": [
+        "广州",
+        "信阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "信阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招生作为核心骨干定位，业务倾斜培养资源，多位核心岗位负责人均由校招生成长而来。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编写需求文档",
+        "洞察、分析能力"
+      ],
+      "posted_at": "2026-11-23T09:24:45",
+      "first_seen_at": "2026-11-24T19:58:46.425442",
+      "last_seen_at": "2026-12-15T20:51:01.592091"
+    },
+    {
+      "id": 1168307,
+      "title": "游戏设计师（AI+策划）",
+      "company": "网易互娱",
+      "brand": "网易互娱",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
+      "company_tags": [],
+      "url": "https://campus.game.163.com/app/detail/index?id=4912&projectId=104",
+      "status": "open",
+      "cities": [
+        "杭州",
+        "上海",
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "游戏策划/制作",
+      "category_l3": "系统策划",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "心理学",
+        "计算机类"
+      ],
+      "graduation_requirement": "学历：本科及以上，2027届应届生（专业不限，计算机、心理学、系统工程等复合背景优先）",
+      "major_requirement": "专业不限，计算机、心理学、系统工程等复合背景优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "LLM",
+        "Agent",
+        "知识工程",
+        "基本概念与技术边界",
+        "基于AI能力设计玩法"
+      ],
+      "posted_at": "2026-11-23T08:42:53",
+      "first_seen_at": "2026-11-24T19:58:46.425442",
+      "last_seen_at": "2026-12-15T20:51:01.592091"
+    },
+    {
+      "id": 1165128,
+      "title": "校招 - 用户研究【体系搭建岗】",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7711282078461282569/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "用户研究",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "统计学",
+        "数据科学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本岗位面向 2027 届应届毕业生，定位为团队内“AI 提效先锋”与“敏捷研究支持者”。你将深度参与用户价值体系的数字化建设，协助负责人利用 AI 工具与大模型能力，将调研数据转化为可落地的效率工具与洞察产品；同时支持海外市场进入的前期用户调研，以及上市车型的闭环体验运营工作。\n2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
+      "major_requirement": "2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI 工具",
+        "大模型解决工作中的难题与挑战",
+        "Python 或 SQL 基础",
+        "Pandas 清洗",
+        "Excel 自动化",
+        "基本统计分析方法",
+        "英语读写"
+      ],
+      "posted_at": "2026-11-23T08:33:37.865000",
+      "first_seen_at": "2026-11-23T20:33:52.834586",
+      "last_seen_at": "2026-12-15T19:25:12.257816"
+    },
+    {
+      "id": 1165129,
+      "title": "校招 - 座舱语音体验产品经理",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7711280899077687593/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "具备自然语言理解、人机交互相关实习或产品经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "自然语言理解",
+        "人机交互",
+        "产品交付能力",
+        "PRD",
+        "流程图",
+        "埋点",
+        "验收口径",
+        "语音体验的数据评估指标",
+        "用户旅程设计能力",
+        "数据和用研",
+        "大模型在对话场景的能力与阶段性边界",
+        "定量/定性的方式",
+        "经营意识",
+        "产品方案在体验、性能、成本等维度的平衡",
+        "AI 工具辅助快速验证体验原型",
+        "交互 demo"
+      ],
+      "posted_at": "2026-11-23T08:29:33.600000",
+      "first_seen_at": "2026-11-23T20:33:52.834586",
+      "last_seen_at": "2026-12-15T19:25:12.257816"
+    },
+    {
+      "id": 1165123,
+      "title": "校招 - 座舱语音体验产品经理",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7711280899077687593/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "校招 - 座舱语音体验产品经理",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "自然语言理解",
+        "人机交互",
+        "产品交付能力",
+        "PRD",
+        "流程图",
+        "埋点与验收口径",
+        "语音体验的数据评估指标",
+        "用户旅程设计能力",
+        "大模型在对话场景的能力与阶段性边界",
+        "定量/定性的方式论证观点",
+        "AI 工具辅助快速验证体验原型"
+      ],
+      "posted_at": "2026-11-23T08:29:33.600000",
+      "first_seen_at": "2026-11-23T20:31:52.948261",
+      "last_seen_at": "2026-12-15T19:24:12.027726"
+    },
+    {
+      "id": 1165445,
+      "title": "华润守正--产品经理岗（应届-人工智能方向）",
+      "company": "华润现代服务（深圳）有限公司",
+      "brand": "华润现代服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228350864119565448",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "华润守正--产品经理岗（应届-人工智能方向）",
+      "major_requirement": "硕士及以上学历，计算机、人工智能等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 9500,
+      "skills": [
+        "产品思维与需求分析能力",
+        "产品设计工具及开发流程"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T21:12:22.014997",
+      "last_seen_at": "2026-12-15T19:09:46.414980"
+    },
+    {
+      "id": 1163076,
+      "title": "产品企划工程师(J11412)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=f82debb1-2b24-464c-94e4-b7253382fd01",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "电气类",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "市场营销、数据分析、国际贸易、机械/电气等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100000,
+      "salary_max": 150000,
+      "skills": [
+        "英语CET-6或同等",
+        "读写英文业务资料",
+        "Excel/PPT",
+        "基础数据分析能力"
+      ],
+      "posted_at": "2026-11-22T20:11:20",
+      "first_seen_at": "2026-11-22T23:36:59.781009",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1161665,
+      "title": "产品管理师(J11369)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=ed428401-edd4-4c73-a726-071187c19526",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "数据产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "经济学",
+        "统计学",
+        "车辆工程",
+        "管理科学与工程类",
+        "市场营销"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "本科及以上学历，市场营销、统计学、经济学、管理类或车辆工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "Excel/BI等工具",
+        "渠道、销量、毛利等经营数据分析",
+        "两轮电动车行业与产品的基本认知"
+      ],
+      "posted_at": "2026-11-20T16:30:18",
+      "first_seen_at": "2026-11-20T23:07:24.108264",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1161673,
+      "title": "产品经理(J11377)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=503f9fd1-b18d-4e1b-860d-6f337e6bd66a",
+      "status": "open",
+      "cities": [
+        "金华",
+        "临沂"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "临沂"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "工业设计",
+        "车辆工程",
+        "管理科学与工程类",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业：本科及以上学历，市场营销、工业设计、车辆工程、机械类、管理类等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 11000,
+      "salary_max": 12000,
+      "skills": [
+        "市场趋势与竞品分析能力",
+        "独立输出调研素材与产品策划方案初稿",
+        "产品从企划到上市的开发流程",
+        "跨部门沟通与项目跟进能力"
+      ],
+      "posted_at": "2026-11-20T16:22:45",
+      "first_seen_at": "2026-11-20T23:07:24.108264",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1161674,
+      "title": "产品经理(J11378)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=80232ea6-fc3f-4fd6-90a4-4715c7968c49",
+      "status": "open",
+      "cities": [
+        "金华",
+        "临沂"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "临沂"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "工业设计",
+        "车辆工程",
+        "管理科学与工程类",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业：本科及以上学历，市场营销、工业设计、车辆工程、机械类、管理类等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "市场趋势与竞品分析能力",
+        "调研素材与产品策划方案初稿",
+        "产品从企划到上市的开发流程",
+        "跨部门沟通与项目跟进能力"
+      ],
+      "posted_at": "2026-11-20T16:21:55",
+      "first_seen_at": "2026-11-20T23:07:24.108264",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1161705,
+      "title": "产品经理(J11384)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=f15ec88f-ee7e-4d57-8792-e6aafe2e1586",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "硬件产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "自动化",
+        "机器人工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，机械、自动化、电子、机器人、控制工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础逻辑分析",
+        "文档撰写能力",
+        "需求整理",
+        "简单 PRD",
+        "竞品分析报告"
+      ],
+      "posted_at": "2026-11-20T10:13:32",
+      "first_seen_at": "2026-11-20T23:07:24.108264",
+      "last_seen_at": "2026-12-15T21:52:22.802268"
+    },
+    {
+      "id": 1160036,
+      "title": "游戏策划管培（27届）",
+      "company": "广州小丑鱼信息科技有限公司",
+      "brand": "广州小丑鱼信息科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pre182pTXUl22QnTI1hhB5z.png",
+      "company_tags": [],
+      "url": "https://xz.gznemo.com/recruitInfo?pid=34",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "游戏策划/制作",
+      "category_l3": "游戏策划",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "游戏策划管培（27届）\n27届本科以上学历，专业不限；",
+      "major_requirement": "27届本科以上学历，专业不限；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑思维",
+        "各类游戏的核心玩法以及系统设计要点",
+        "口头表达和书写能力"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T20:16:49.310981",
+      "last_seen_at": "2026-12-15T20:41:15.537512"
+    },
+    {
+      "id": 1154586,
+      "title": "产品经理岗(J11264)",
+      "company": "长江证券",
+      "brand": "长江证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cjzq.zhiye.com/campus/detail?jobAdId=5279aa69-ccd4-4402-a577-50d9a577fe37",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学",
+        "数学类",
+        "统计学",
+        "电子信息类",
+        "自动化",
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "2027届硕士研究生及以上学历，计算机、软件工程、金融学、数学、统计学、电子信息、自动化等相关专业；",
+      "major_requirement": "2027届硕士研究生及以上学历，计算机、软件工程、金融学、数学、统计学、电子信息、自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机基础",
+        "项目管理能力",
+        "数据分析"
+      ],
+      "posted_at": "2026-11-18T15:42:17",
+      "first_seen_at": "2026-11-18T23:34:42.138879",
+      "last_seen_at": "2026-12-15T20:34:31.742190"
+    },
+    {
+      "id": 1154584,
+      "title": "技术管理岗(J11266)",
+      "company": "长江证券",
+      "brand": "长江证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3kA3dI2CJR732tU0e3XdNEi.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://cjzq.zhiye.com/campus/detail?jobAdId=692b9720-af9f-481c-9d64-05e799d949c7",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融学",
+        "新闻传播学类",
+        "数学类",
+        "统计学",
+        "电子信息类",
+        "自动化",
+        "计算机类",
+        "软件工程",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "2027届硕士研究生及以上学历，计算机、软件、金融学、数学、管理科学与工程、统计学、电子信息、自动化、新闻等相关专业；",
+      "major_requirement": "2027届硕士研究生及以上学历，计算机、软件、金融学、数学、管理科学与工程、统计学、电子信息、自动化、新闻等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品文字整理和表达能力",
+        "计算机基础知识",
+        "数据分析能力",
+        "主流的技术管理方法及工具"
+      ],
+      "posted_at": "2026-11-18T15:42:17",
+      "first_seen_at": "2026-11-18T23:34:42.138879",
+      "last_seen_at": "2026-12-15T20:34:31.742190"
+    },
+    {
+      "id": 1154070,
+      "title": "产品经理（教评部-校招）",
+      "company": "麦可思",
+      "brand": "麦可思",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/mycos/91983#/job/a4c5677c-3bfe-452d-a9b1-e9172bd83d8a",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026届本科及以上应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力",
+        "数据洞察与分析能力",
+        "Word/Excel/PPT等办公软件",
+        "文档撰写能力"
+      ],
+      "posted_at": "2026-11-18T14:32:49",
+      "first_seen_at": "2026-11-18T22:27:08.911133",
+      "last_seen_at": "2026-12-15T20:05:56.678820"
+    },
+    {
+      "id": 1153127,
+      "title": "产品规划岗",
+      "company": "吉利汽车",
+      "brand": "吉利汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/1496f8eb-4cb7-4dce-94c8-a95281876853",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "计算机科学与技术",
+        "信息管理与信息系统",
+        "市场营销"
+      ],
+      "graduation_requirement": "在校表现：学习成绩优良，拿过奖学金，在校担任学生会职务。",
+      "major_requirement": "车辆工程、计算机科学与技术、信息管理与信息系统、市场营销",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PPT、Excel等office办公软件",
+        "数据透视表",
+        "数据处理",
+        "计算机二级",
+        "主流AI工具",
+        "文案生成",
+        "数据清洗",
+        "初稿撰写"
+      ],
+      "posted_at": "2026-11-18T13:38:08",
+      "first_seen_at": "2026-11-18T20:45:42.634603",
+      "last_seen_at": "2026-12-15T21:00:31.689111"
+    },
+    {
+      "id": 1153101,
+      "title": "产品规划岗",
+      "company": "吉利控股集团",
+      "brand": "吉利控股集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/1496f8eb-4cb7-4dce-94c8-a95281876853",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "计算机科学与技术",
+        "信息管理与信息系统",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业能力：车辆工程、计算机科学与技术、信息管理与信息系统、市场营销。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机二级",
+        "PPT、Excel等office办公软件",
+        "数据透视表",
+        "数据处理",
+        "主流AI工具"
+      ],
+      "posted_at": "2026-11-18T13:38:08",
+      "first_seen_at": "2026-11-18T20:43:31.911740",
+      "last_seen_at": "2026-12-15T20:45:53.662658"
+    },
+    {
+      "id": 1153092,
+      "title": "产品规划岗",
+      "company": "吉利汽车",
+      "brand": "吉利汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/1496f8eb-4cb7-4dce-94c8-a95281876853",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "计算机科学与技术",
+        "信息管理与信息系统",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业能力：车辆工程、计算机科学与技术、信息管理与信息系统、市场营销。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计算机二级",
+        "PPT、Excel等office办公软件",
+        "数据透视表",
+        "数据处理",
+        "主流AI工具"
+      ],
+      "posted_at": "2026-11-18T13:38:08",
+      "first_seen_at": "2026-11-18T20:42:29.232826",
+      "last_seen_at": "2026-12-15T19:22:22.692680"
+    },
+    {
+      "id": 1153751,
+      "title": "校招-AI客服系统运营专员(J18255)",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/campus/detail?jobAdId=32c9714d-aefd-4351-b1a7-5b8151f2a79c",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "统计学",
+        "汽车服务工程",
+        "人工智能",
+        "计算机类",
+        "信息管理与信息系统",
+        "市场营销"
+      ],
+      "graduation_requirement": "学历专业：本科及以上学历，2027届应届毕业生；计算机、人工智能、统计学、信息管理、汽车服务工程、市场营销等相关专业优先。",
+      "major_requirement": "计算机、人工智能、统计学、信息管理、汽车服务工程、市场营销等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "NLP",
+        "语音识别",
+        "智能客服",
+        "ChatGPT、文心一言等大模型工具的使用逻辑",
+        "数据分析能力",
+        "Excel（数据透视表、VLOOKUP等）",
+        "文字表达能力",
+        "跨部门沟通"
+      ],
+      "posted_at": "2026-11-18T13:23:34",
+      "first_seen_at": "2026-11-18T22:13:35.480452",
+      "last_seen_at": "2026-12-15T21:44:20.047663"
+    },
+    {
+      "id": 1153874,
+      "title": "27届校招-助理产品需求工程师",
+      "company": "移远通信",
+      "brand": "移远通信",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EjxuRE1Qp95sV5L1LLM5D.jpg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/quectel/65934#/job/fa68293b-7086-47ca-9fad-f22733da692d",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "需求分析工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "计算机类",
+        "软件工程",
+        "信息管理与信息系统",
+        "设计学类"
+      ],
+      "graduation_requirement": "27届校招-助理产品需求工程师\n2027 届本科及以上，计算机、软件、信息管理、经管、设计类专业优先，专业不限",
+      "major_requirement": "计算机、软件、信息管理、经管、设计类专业优先，专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "原型工具（Axure / Figma / 墨刀）",
+        "思维导图（XMind / Visio）",
+        "基础数据处理能力",
+        "Excel",
+        "文档功底",
+        "结构化 PRD"
+      ],
+      "posted_at": "2026-11-18T11:31:29",
+      "first_seen_at": "2026-11-18T22:18:05.427191",
+      "last_seen_at": "2026-12-15T20:05:09.813985"
+    },
+    {
+      "id": 1150850,
+      "title": "科研科创产品经理",
+      "company": "隧道股份",
+      "brand": "隧道股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/BKiJZ1A7IBL3HPbh14DSGdI.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://stec-sucg.zhiye.com/campus/detail?jobAdId=66da9467-f1bd-4918-bb57-1331af9256b4",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "建筑学",
+        "城乡规划"
+      ],
+      "graduation_requirement": "全日制省重点以上2027届应届硕士研究生",
+      "major_requirement": "专业要求：建筑学、建筑结构、建筑材料、城乡规划等与岗位内容相关理工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "与岗位内容相匹配的专业知识结构和研究能力"
+      ],
+      "posted_at": "2026-11-17T17:50:47",
+      "first_seen_at": "2026-11-17T23:13:32.953049",
+      "last_seen_at": "2026-12-15T22:12:33.403142"
+    },
+    {
+      "id": 1149872,
+      "title": "2027届-硕士-新兴科技管理培训生-宁波",
+      "company": "康龙化成（宁波）科技发展有限公司",
+      "brand": "康龙化成科技发展",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/fda22a2a-46a7-46b6-8e8e-57e57938b0bb",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届-硕士-新兴科技管理培训生-宁波\n2027 届硕士毕业生。国内 985 / 211 院校硕士，专业不限，信息技术类、理工类、医药类均可。",
+      "major_requirement": "专业不限，信息技术类、理工类、医药类均可。",
+      "major_status": "unrestricted",
+      "overseas_students": false,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6 及以上",
+        "阅读英文技术文档",
+        "撰写英文邮件与报告"
+      ],
+      "posted_at": "2026-11-17T16:39:41",
+      "first_seen_at": "2026-11-17T22:08:21.472005",
+      "last_seen_at": "2026-12-15T20:17:22.919231"
+    },
+    {
+      "id": 1149612,
+      "title": "物流解决方案岗",
+      "company": "中粮贸易有限公司",
+      "brand": "中粮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8970513&jobid=174250332",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "计算机类",
+        "信息管理与信息系统",
+        "物流管理与工程类",
+        "物流管理"
+      ],
+      "graduation_requirement": "经验要求：在校生/应届生",
+      "major_requirement": "专业要求：物流、计算机、信息管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 30000,
+      "skills": [
+        "物流与多式联运业务理论基础",
+        "业务理解与需求拆解能力",
+        "B端产品思维",
+        "文字总结能力"
+      ],
+      "posted_at": "2026-11-17T16:15:29",
+      "first_seen_at": "2026-11-17T21:48:48.604076",
+      "last_seen_at": "2026-12-15T19:51:40.526866"
+    },
+    {
+      "id": 1150573,
+      "title": "AI游戏制作人（校招）",
+      "company": "掌趣科技",
+      "brand": "掌趣科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gaXqZ47sHHt3lUfhOJnwzB.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/playcrab/43628#/job/2149399a-341f-44fd-a42d-a4ad7b2c744b",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "游戏策划/制作",
+      "category_l3": "游戏制作人",
+      "education_min": "none",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "美术学类"
+      ],
+      "graduation_requirement": "27 届校招正式 offer；",
+      "major_requirement": "不限专业，策划、程序、美术、数媒、交互、计算机等背景都欢迎。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流生成式 AI / Agent / AIGC 工具的能力和边界"
+      ],
+      "posted_at": "2026-11-17T15:11:13",
+      "first_seen_at": "2026-11-17T22:40:36.678592",
+      "last_seen_at": "2026-12-15T20:21:24.090466"
+    },
+    {
+      "id": 1151125,
+      "title": "产品开发校招生（GTM）(J13137)",
+      "company": "扬腾创新",
+      "brand": "扬腾创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46GukRvEZcOXaruq14NpGw.ico",
+      "company_tags": [],
+      "url": "https://yangtenginnovation-compus.zhiye.com/campus/detail?jobAdId=f7d4a5cb-a3de-4fba-baf1-a846534cd322",
+      "status": "open",
+      "cities": [
+        "福州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "福州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届应届毕业生，本科以上学历，汽配、采购、跨境产品开发相关实习背景优先；无相关经验，但热爱汽配跨境赛道、愿意长期深耕也欢迎投递。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 15000,
+      "skills": [
+        "Office",
+        "Excel 基础数据整理分析",
+        "英语四级"
+      ],
+      "posted_at": "2026-11-17T09:27:28",
+      "first_seen_at": "2026-11-17T23:47:12.314964",
+      "last_seen_at": "2026-12-15T22:34:40.658626"
+    },
+    {
+      "id": 1148741,
+      "title": "技术产品经理",
+      "company": "京东",
+      "brand": "京东",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus.jd.com#/details?id=9468",
+      "status": "open",
+      "cities": [
+        "北京",
+        "成都",
+        "深圳",
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "AI产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "心理学",
+        "统计学",
+        "人工智能",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "2026年10月1日至2027年9月30日期间毕业，统招本科及以上学历；",
+      "major_requirement": "计算机、人工智能、自动化、统计学、心理学、交互设计等相关背景优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品开发",
+        "设计",
+        "测试",
+        "运营",
+        "AI技术",
+        "通用AI工具（如对话式AI）",
+        "文字表达能力"
+      ],
+      "posted_at": "2026-11-17T04:14:09",
+      "first_seen_at": "2026-11-17T19:32:23.649453",
+      "last_seen_at": "2026-12-15T20:57:13.795968"
+    },
+    {
+      "id": 1149971,
+      "title": "产品线-商品企划-猛士汽车",
+      "company": "猛士科技（襄阳）有限公司",
+      "brand": "猛士科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3dYOZb1cVXkL1HmJhD4uy3z9.ico",
+      "company_tags": [
+        "soe",
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227449822645323931",
+      "status": "open",
+      "cities": [
+        "武汉",
+        "襄阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        },
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "襄阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "产品经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "传播学",
+        "应用心理学",
+        "统计学",
+        "工业设计",
+        "车辆工程",
+        "交通运输",
+        "市场营销"
+      ],
+      "graduation_requirement": "按时取得毕业证、学位证、英语四级/六级证书",
+      "major_requirement": "车辆工程、应用心理学、人机交互、统计学、传播学、工业设计、营销管理、市场营销、交通运输等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 13000,
+      "salary_max": 16000,
+      "skills": [
+        "英语四级/六级证书"
+      ],
+      "posted_at": "2026-11-17T00:00:00",
+      "first_seen_at": "2026-11-17T22:14:52.454788",
+      "last_seen_at": "2026-12-15T19:19:19.888150"
+    }
+  ]
+}
