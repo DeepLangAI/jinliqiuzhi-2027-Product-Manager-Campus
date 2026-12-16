@@ -4879,61 +4879,6 @@
       "last_seen_at": "2026-12-15T20:56:57.242570"
     },
     {
-      "id": 1168402,
-      "title": "游戏数值策划（27届）",
-      "company": "广州小丑鱼信息科技有限公司",
-      "brand": "广州小丑鱼信息科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pre182pTXUl22QnTI1hhB5z.png",
-      "company_tags": [],
-      "url": "https://xz.gznemo.com/recruitInfo?pid=35",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "游戏策划/制作",
-      "category_l3": "游戏数值策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "数学与应用数学",
-        "统计学"
-      ],
-      "graduation_requirement": "游戏数值策划（27届）",
-      "major_requirement": "本科及以上学历，数学、统计学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "市面主流游戏"
-      ],
-      "posted_at": "2026-11-24T00:00:00",
-      "first_seen_at": "2026-11-24T20:15:26.027894",
-      "last_seen_at": "2026-12-15T20:41:15.537512"
-    },
-    {
       "id": 1163979,
       "title": "AI解决方案岗",
       "company": "平安集团",
@@ -5122,76 +5067,6 @@
         "洞察、分析能力"
       ],
       "posted_at": "2026-11-23T09:24:45",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-15T20:51:01.592091"
-    },
-    {
-      "id": 1168307,
-      "title": "游戏设计师（AI+策划）",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4912&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "游戏策划/制作",
-      "category_l3": "系统策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "心理学",
-        "计算机类"
-      ],
-      "graduation_requirement": "学历：本科及以上，2027届应届生（专业不限，计算机、心理学、系统工程等复合背景优先）",
-      "major_requirement": "专业不限，计算机、心理学、系统工程等复合背景优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "LLM",
-        "Agent",
-        "知识工程",
-        "基本概念与技术边界",
-        "基于AI能力设计玩法"
-      ],
-      "posted_at": "2026-11-23T08:42:53",
       "first_seen_at": "2026-11-24T19:58:46.425442",
       "last_seen_at": "2026-12-15T20:51:01.592091"
     },
@@ -5749,59 +5624,6 @@
       "posted_at": "2026-11-20T10:13:32",
       "first_seen_at": "2026-11-20T23:07:24.108264",
       "last_seen_at": "2026-12-15T21:52:22.802268"
-    },
-    {
-      "id": 1160036,
-      "title": "游戏策划管培（27届）",
-      "company": "广州小丑鱼信息科技有限公司",
-      "brand": "广州小丑鱼信息科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pre182pTXUl22QnTI1hhB5z.png",
-      "company_tags": [],
-      "url": "https://xz.gznemo.com/recruitInfo?pid=34",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "游戏策划/制作",
-      "category_l3": "游戏策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "游戏策划管培（27届）\n27届本科以上学历，专业不限；",
-      "major_requirement": "27届本科以上学历，专业不限；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "逻辑思维",
-        "各类游戏的核心玩法以及系统设计要点",
-        "口头表达和书写能力"
-      ],
-      "posted_at": "2026-11-20T00:00:00",
-      "first_seen_at": "2026-11-20T20:16:49.310981",
-      "last_seen_at": "2026-12-15T20:41:15.537512"
     },
     {
       "id": 1154586,
@@ -6454,55 +6276,6 @@
       "posted_at": "2026-11-17T16:15:29",
       "first_seen_at": "2026-11-17T21:48:48.604076",
       "last_seen_at": "2026-12-15T19:51:40.526866"
-    },
-    {
-      "id": 1150573,
-      "title": "AI游戏制作人（校招）",
-      "company": "掌趣科技",
-      "brand": "掌趣科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gaXqZ47sHHt3lUfhOJnwzB.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/playcrab/43628#/job/2149399a-341f-44fd-a42d-a4ad7b2c744b",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "游戏策划/制作",
-      "category_l3": "游戏制作人",
-      "education_min": "none",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "美术学类"
-      ],
-      "graduation_requirement": "27 届校招正式 offer；",
-      "major_requirement": "不限专业，策划、程序、美术、数媒、交互、计算机等背景都欢迎。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "主流生成式 AI / Agent / AIGC 工具的能力和边界"
-      ],
-      "posted_at": "2026-11-17T15:11:13",
-      "first_seen_at": "2026-11-17T22:40:36.678592",
-      "last_seen_at": "2026-12-15T20:21:24.090466"
     },
     {
       "id": 1151125,
