@@ -1,8 +1,8 @@
 # 2027 产品经理校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的产品经理方向的校招岗位，共 101 个，每天自动更新。
+最近 30 天企业官网新发布的产品经理方向的校招岗位，共 96 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_product-manager_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,16 +28,16 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
-- [产品经理](#产品经理)（50）
+- [产品经理](#产品经理)（48）
 - [AI产品经理](#ai产品经理)（28）
-- [产品专员/助理](#产品专员助理)（9）
+- [产品专员/助理](#产品专员助理)（7）
 - [硬件产品经理](#硬件产品经理)（5）
 - [数据产品经理](#数据产品经理)（3）
-- [需求分析工程师](#需求分析工程师)（2）
+- [需求分析工程师](#需求分析工程师)（1）
 - [用户研究](#用户研究)（1）
 - [其他](#其他)（3）
 
@@ -45,11 +45,12 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中国电建 | 软件产品工程师(J10581) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
+| 中国电建 | 软件产品工程师(J10581) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213599.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
+| 中国电建 | 数字化工程师（水电与抽蓄）(J10582) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
+| 中国电建 | 数字化工程师（水电与抽蓄）(J10582) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 潍柴动力 | G-产品推进工程师(J12732) | 潍坊 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 中国电建 | 数字化工程师（水电与抽蓄）(J10582) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 中国电建 | 数字化工程师（水电与抽蓄）(J10582) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206648.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 中国电建 | 软件产品工程师(J10581) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 中国电建 | 软件产品工程师(J10581) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 北京现代汽车 | 事业企划(J13728) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203594.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 北京现代汽车 | 智能网联(J13733) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203596.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 金山办公 | 管培生（产品方向）-面向2027届-北京 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203166.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
@@ -70,7 +71,6 @@
 | 货拉拉 | 保险产品经理 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 货拉拉 | 保险产品经理 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183262.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 货拉拉 | 保险产品经理 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 货拉拉 | 保险产品经理 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183260.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 河南省视博电子 | 产品经理（官方ETC） | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 北汽集团 | 整车产品经理（战略）(J14529) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179003.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 北汽集团 | 整车产品经理（车型）(J14528) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179002.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
@@ -93,8 +93,6 @@
 | 绿源集团控股 | 产品企划工程师(J11412) | 金华 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 绿源集团控股 | 产品经理(J11377) | 金华、临沂 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 绿源集团控股 | 产品经理(J11378) | 金华、临沂 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161674.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 长江证券 | 产品经理岗(J11264) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154586.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 长江证券 | 技术管理岗(J11266) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154584.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 
 ## AI产品经理
 
@@ -107,7 +105,8 @@
 | 上海数图健康医药科技 | AI产品助理（医药数据方向） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209370.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 上海数图健康医药科技 | AI产品助理（医药数据方向） | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209088.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 好未来集团 | 27校招-AI产品经理-数据中台 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1210268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 货拉拉 | AI产品经理 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205470.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
+| 货拉拉 | AI产品经理 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205585.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
+| 货拉拉 | AI产品经理 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205469.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 蚂蚁集团 | 【医学专项】蚂蚁健康-医学策略（临床专科/中医/泛健康方向）-杭州/北京 | 杭州、北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 北京神舟航天软件技术 | AI咨询工程师-工业制造方向-27校招(J10269) | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199291.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 中远海运科技 | AI产品经理（航服27年校招） | 上海、广州、深圳 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
@@ -127,21 +126,18 @@
 | 蔚来 | 校招 - 座舱语音体验产品经理 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165129.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 蔚来 | 校招 - 座舱语音体验产品经理 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165123.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 | 华润现代服务 | 华润守正--产品经理岗（应届-人工智能方向） | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
-| 零跑汽车 | 校招-AI客服系统运营专员(J18255) | 杭州 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86) |
 
 ## 产品专员/助理
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 广东博迈医疗科技 | 国际产品管培生 | 东莞 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213299.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国水环境集团 | 助理工程师 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1214053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 星纵数字 | 产品专员(J12366) | 厦门 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 雅迪科技集团 | 2027届校招-助理IT产品经理-产品方向（无锡） | 无锡 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 字节跳动 | 金融风控产品经理 - 国际支付 | 北京、上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 伊利 | 伊利2027届校招-人力培训生（总部-数字化） | 呼和浩特 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185150.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 天音控股 | 穗彩管培生 | 深圳 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177772.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 麦可思 | 产品经理（教评部-校招） | 成都 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154070.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 吉利汽车 | 产品规划岗 | 宁波 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153127.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 吉利控股集团 | 产品规划岗 | 宁波 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 吉利汽车 | 产品规划岗 | 宁波 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153092.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 
 ## 硬件产品经理
 
@@ -166,7 +162,6 @@
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 宜宾人才发展集团 | 四川安吉物流集团有限公司-数字化BP岗-A000FX | 宜宾 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 移远通信 | 27届校招-助理产品需求工程师 | — | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 用户研究
 
